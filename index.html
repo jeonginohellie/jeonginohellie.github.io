@@ -1,0 +1,227 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <title>Jeongin Oh</title>
+
+    <meta name="author" content="Jeongin Oh">
+    <meta name="description" content="Jeongin Oh — robot learning, in-context imitation learning, assistive robots">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+    <style>
+      .entry { padding: 8px 16px; }
+      .entry p { margin: 6px 0 0 0; }
+      .meta { color: #555; }
+      ul.plain { margin: 6px 0 0 0; padding-left: 20px; }
+      ul.plain li { margin-bottom: 4px; }
+    </style>
+  </head>
+
+  <body>
+    <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+      <tr style="padding:0px">
+        <td style="padding:0px">
+
+          <!-- ================= HEADER ================= -->
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr style="padding:0px">
+              <td style="padding:2.5%;width:63%;vertical-align:middle">
+                <p class="name" style="text-align: center;">
+                  Jeongin Oh
+                </p>
+                <p>
+                  I'm an undergraduate student in Data Science at <a href="https://www.ewha.ac.kr/">Ewha Womans University</a> in Seoul (expected June 2027).
+                  I'm a research assistant at the Robot Interactive Intelligence (RobIn) Lab at <a href="https://www.utexas.edu/">The University of Texas at Austin</a>, where I work on in-context imitation learning for robot manipulation.
+                </p>
+                <p>
+                  I was an exchange student in Computer Science at UT Austin (Spring 2026) and in Mathematics and Computer Science at Université Paris 1 Panthéon-Sorbonne (Fall 2025).
+                  Before moving to robotics, I was a research assistant at the Ewha Health Data Science Lab, working on statistical modeling of health and environmental data.
+                </p>
+                <p style="text-align:center">
+                  <a href="mailto:jeonginohellie@gmail.com">Email</a> &nbsp;/&nbsp;
+                  <a href="data/JeonginOh-CV.pdf">CV</a> &nbsp;/&nbsp;
+                  <a href="https://github.com/jeonginohellie">GitHub</a> &nbsp;/&nbsp;
+                  <a href="https://www.linkedin.com/in/jeongin-oh-ellie/">LinkedIn</a>
+                </p>
+              </td>
+              <td style="padding:2.5%;width:37%;max-width:37%">
+                <img style="width:100%;max-width:100%;object-fit:cover;border-radius:50%;" alt="Jeongin Oh" src="images/JeonginOh.jpg" onerror="this.style.display='none'">
+              </td>
+            </tr>
+          </tbody></table>
+
+          <!-- ================= RESEARCH ================= -->
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <h2>Research</h2>
+                <p>
+                  I'm interested in robot learning, especially data-efficient imitation learning that lets a robot adapt to a new task from only a few demonstrations, with the long-term goal of building assistive robots.
+                </p>
+              </td>
+            </tr>
+          </tbody></table>
+
+          <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+
+            <tr bgcolor="#ffffd0">
+              <td class="entry">
+                <span class="papertitle">In-Context Imitation Learning with Efficient Hybrid Sequence Architectures</span>
+                <br>
+                <em>RobIn Lab, UT Austin</em> (remote), May 2026 &ndash; present
+                <p>
+                  Investigating hybrid sequence architectures that combine full attention, state-space models (Longhorn), and linear attention (Gated DeltaNet) for efficient few-shot in-context imitation learning (ICIL) in robot manipulation.
+                  Controlled experiments on the LIBERO benchmark compare Transformer, SSM, and hybrid backbones on task generalization, long-context extrapolation, and robustness to irrelevant demonstrations, and explore how attention-layer allocation and placement trade off task success, context retrieval, and inference efficiency.
+                </p>
+              </td>
+            </tr>
+
+            <tr bgcolor="#ffffd0">
+              <td class="entry">
+                <span class="papertitle">Data-Efficient Policy Improvement via Human-in-the-Loop Imitation Learning on a Real Robot Arm</span>
+                <br>
+                <em>RobIn Lab, UT Austin</em>, May 2026 &ndash; present
+                <p>
+                  Deployed &pi;<sub>0.5</sub> and a custom conditional flow matching (CFM) policy on a Kinova Gen3 arm, and built a DAgger-style pipeline with SpaceMouse takeover for intervention data collection.
+                  Improved can pick-and-place success from <strong>1/10 to 7/10</strong> trials through systematic deployment debugging and diverse demonstrations,
+                  resolving real-world failures across action-space design (relative vs. absolute end-effector actions), robot state and camera integration, camera calibration, and real-time control
+                  (PyTorch/JAX, DINOv2, ROS 2, Docker, HDF5/rosbag).
+                </p>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="entry">
+                <span class="papertitle">Seasonal Variation and Risk Analysis of ER Admissions</span>
+                <br>
+                <em>Health Data Science Lab, Ewha Womans University</em>, Sep 2024 &ndash; Jun 2025
+                <p>
+                  Quantified the seasonal relative risk of acute cardiac and neurological events with non-linear Poisson regression (GAM), modeling continuous seasonal effects with cyclic cubic splines and adjusting for environmental confounding with a separate smooth term for mean temperature.
+                </p>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="entry">
+                <span class="papertitle">Quantifying Environmental Justice Disparities in Air Pollution Exposure Across the U.S.</span>
+                <br>
+                <em>Health Data Science Lab, Ewha Womans University</em>, Sep 2024 &ndash; Jun 2025
+                <p>
+                  Measured environmental inequality by computing population-weighted means for 40+ socioeconomic subgroups and applying the Atkinson Index and coefficient of variation relative to NAAQS standards.
+                </p>
+              </td>
+            </tr>
+
+          </tbody></table>
+
+          <!-- ================= PROJECTS ================= -->
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <h2>Selected Projects</h2>
+              </td>
+            </tr>
+          </tbody></table>
+
+          <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+
+            <tr>
+              <td class="entry">
+                <span class="papertitle">Adaptive Observation Histories for Multi-Agent Reinforcement Learning</span>
+                <br>
+                <em>Data Science Capstone Project Competition &ndash; 3rd Place</em> &middot; <span class="meta">PyTorch, PPO</span>
+                <p>
+                  An adaptive history-selection framework uses PPO-based centralized decision-making to adjust observation windows for five decentralized agents under changing resource dynamics,
+                  achieving approximately 10% higher collective reward than the best fixed-history baseline while avoiding critical resource depletion.
+                </p>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="entry">
+                <span class="papertitle">Visual Perception Pipeline for Instance Segmentation &amp; Classification</span>
+                <br>
+                <span class="meta">Detectron2, PyTorch</span>
+                <p>
+                  Fine-tuned Mask R-CNN on a 4,000+ image dataset for multi-class instance segmentation, improving small-object detection AP from 65 to 91 by tuning the learning-rate schedule and crop augmentations,
+                  and integrated a ResNet-18 shape classifier (90% accuracy) into an end-to-end pipeline.
+                </p>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="entry">
+                <span class="papertitle">Parkinson's Disease scRNA-seq Gene Interaction Analysis</span>
+                <br>
+                <span class="meta">GNN, PyTorch, NetworkX, Python</span>
+                <p>
+                  Preprocessed 41,000+ cells of single-cell RNA-seq data and identified 45 cell clusters (VST normalization, Louvain clustering, UMAP),
+                  then computed betweenness centrality on a GNN-derived gene interaction network to identify the top 10 hub genes and 3 co-expression communities linked to Parkinson's disease mechanisms.
+                </p>
+              </td>
+            </tr>
+
+          </tbody></table>
+
+          <!-- ================= MISC ================= -->
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+
+                <h2>Education</h2>
+                <ul class="plain">
+                  <li><strong>Ewha Womans University</strong>, B.Eng. in Data Science, expected Jun 2027 &middot; GPA 3.72/4.0</li>
+                  <li><strong>The University of Texas at Austin</strong>, Exchange Student in Computer Science, Jan &ndash; May 2026 &middot; GPA 3.91/4.0</li>
+                  <li><strong>Université Paris 1 Panthéon-Sorbonne</strong>, Exchange Student in Mathematics and Computer Science, Sep 2025 &ndash; Jan 2026</li>
+                </ul>
+
+                <h2>Teaching</h2>
+                <ul class="plain">
+                  <li>Teaching Assistant, Data Structures, Ewha Womans University, Mar &ndash; Jun 2025</li>
+                </ul>
+
+                <h2>Honors &amp; Awards</h2>
+                <ul class="plain">
+                  <li>Korea&ndash;U.S. Government Special Scholarship for Outstanding STEM Students (KORUS), Nov 2025 &ndash; USD 9,000 grant</li>
+                  <li>Gaheon Sindoh Scholarship, Gaheon Sindoh Foundation, Mar 2025 &ndash; full tuition for 5 semesters</li>
+                  <li>Data Science H1 Scholarship, Ewha Womans University, Mar 2023 &ndash; full tuition for the first year</li>
+                </ul>
+
+                <h2>Leadership &amp; Community</h2>
+                <ul class="plain">
+                  <li>Program Leader, Gruteogi Community Engagement Program, Chupungnyeong, Mar 2024 &ndash; Aug 2025</li>
+                  <li>Founder &amp; Leader, Random Forest (Band Club of the Department of AI), Sep 2024 &ndash; Aug 2025</li>
+                  <li>Global Student Mentor, Ewha Womans University, Mar &ndash; Jul 2025</li>
+                  <li>Korean Language Assistant Volunteer for international students, Sep 2024 &ndash; Feb 2025</li>
+                </ul>
+
+                <h2>Skills</h2>
+                <p>
+                  <strong>Languages:</strong> Python, C++, R, Bash &nbsp;&middot;&nbsp;
+                  <strong>Robotics:</strong> ROS 2, MuJoCo, Gymnasium, LIBERO, Kinova Gen3 &nbsp;&middot;&nbsp;
+                  <strong>ML:</strong> PyTorch, JAX, Hugging Face, OpenPI &nbsp;&middot;&nbsp;
+                  <strong>Tools:</strong> Linux, Docker, Git
+                </p>
+
+              </td>
+            </tr>
+          </tbody></table>
+
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+              <td style="padding:0px">
+                <br>
+                <p style="text-align:right;font-size:small;">
+                  Website template from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a>.
+                </p>
+              </td>
+            </tr>
+          </tbody></table>
+
+        </td>
+      </tr>
+    </tbody></table>
+  </body>
+</html>
