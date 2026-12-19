@@ -1,0 +1,399 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <title>Jeongin Oh</title>
+
+    <meta name="author" content="Jeongin Oh">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+    
+  </head>
+
+  <body>
+    <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+      <tr style="padding:0px">
+        <td style="padding:0px">
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr style="padding:0px">
+              <td style="padding:2.5%;width:63%;vertical-align:middle">
+                <p class="name" style="text-align: center;">
+                  Jeongin Oh
+                </p>
+                <p>
+		I'm an undergraduate student in <a href="https://www.ewha.ac.kr/">Data Science at Ewha Womans University</a> in Seoul, expecting to graduate in 2027.
+		I'm currently a research assistant at the Robot Interactive Intelligence Lab (RobIn), <a href="https://robotics.utexas.edu/">Texas Robotics</a>, at <a href="https://www.utexas.edu/">The University of Texas at Austin</a>, where I work on human-in-the-loop data collection for fine-tuning vision-language-action models on a real robot arm.
+		I spent Spring 2026 at UT Austin as an exchange student in Computer Science.
+                </p>
+                <p>
+		Previously, I was a research assistant at the Ewha Health Data Science Lab, where I worked on statistical modeling of environmental health data.
+		I've received the <a href="https://www.studyinkorea.go.kr/">Korea&ndash;U.S. Government Special Scholarship for Outstanding STEM Students (KORUS)</a>.
+                </p>
+                <p style="text-align:center">
+                  <a href="mailto:jeonginohellie@gmail.com">Email</a> &nbsp;/&nbsp;
+                  <a href="data/JeonginOh-CV.pdf">CV</a> &nbsp;/&nbsp;
+                  <a href="https://github.com/jeonginohellie">GitHub</a> &nbsp;/&nbsp;
+                  <a href="www.linkedin.com/in/jeongin-oh-ellie">LinkedIn</a>
+                  <!-- &nbsp;/&nbsp; <a href="https://github.com/YOUR_GITHUB">Github</a> -->
+                </p>
+              </td>
+              <td style="padding:2.5%;width:37%;max-width:37%">
+                <a href="images/JeonginOh.jpg"><img style="width:100%;max-width:100%;object-fit: cover; border-radius: 50%;" alt="profile photo" src="images/JeonginOh.jpg" class="hoverZoomLink"></a>
+              </td>
+            </tr>
+          </tbody></table>
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+              <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <h2>Research</h2>
+                <p>
+                  I'm interested in robot learning and multimodal, embodied AI. Most of my current work is about how vision-language-action models can learn from human corrections on real robots, and how foundation models can provide scalable supervision (like automated reward labeling) for robot data. Some work is <span class="highlight">highlighted</span>.
+                </p>
+              </td>
+            </tr>
+          </tbody></table>
+          <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+
+
+<tr onmouseout="dagger_stop()" onmouseover="dagger_start()" bgcolor="#ffffd0">
+  <td style="padding:16px;width:20%;vertical-align:middle">
+    <div class="one">
+      <div class="two" id='dagger_image'><video  width=100% height=100% muted autoplay loop>
+      <source src="images/dagger.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+      </video></div>
+      <img src='images/dagger.jpg' width="160">
+    </div>
+    <script type="text/javascript">
+      function dagger_start() {
+        document.getElementById('dagger_image').style.opacity = "1";
+      }
+
+      function dagger_stop() {
+        document.getElementById('dagger_image').style.opacity = "0";
+      }
+      dagger_stop()
+    </script>
+  </td>
+  <td style="padding:8px;width:80%;vertical-align:middle">
+    <span class="papertitle">DAgger-Based Data Collection for Vision-Language-Action Model Fine-Tuning</span>
+    <br>
+    <strong>Jeongin Oh</strong>, Research Assistant
+    <br>
+    <em>RobIn Lab, Texas Robotics, UT Austin</em>, 2026 &ndash; present
+    <br>
+    <!-- <a href="#">project page</a> / <a href="#">code</a> -->
+    <p></p>
+    <p>
+    Deploying a &pi;<sub>0.5</sub> VLA on a Kinova Gen3 7-DOF arm (ROS2 + Kortex API) and letting a human step in with a SpaceMouse, DAgger-style, turns every correction into synchronized training data for VLA fine-tuning.
+    </p>
+    <p>
+    An end-to-end pipeline converts ROS2 recordings into PyTorch datasets with configurable preprocessing and action representations. Benchmarking GPT-5.5, Gemini 2.5 Flash, and Gemma 3 on task-outcome classification informs the design of a VLM-based reward labeling pipeline.
+    </p>
+  </td>
+</tr>
+
+
+<tr onmouseout="er_stop()" onmouseover="er_start()">
+  <td style="padding:16px;width:20%;vertical-align:middle">
+    <div class="one">
+      <div class="two" id='er_image'>
+        <img src='images/er_after.jpg' width=100%>
+      </div>
+      <img src='images/er_before.jpg' width=100%>
+    </div>
+    <script type="text/javascript">
+      function er_start() {
+        document.getElementById('er_image').style.opacity = "1";
+      }
+
+      function er_stop() {
+        document.getElementById('er_image').style.opacity = "0";
+      }
+      er_stop()
+    </script>
+  </td>
+  <td style="padding:8px;width:80%;vertical-align:middle">
+    <span class="papertitle">Seasonal Variation and Risk Analysis of ER Admissions</span>
+    <br>
+    <strong>Jeongin Oh</strong>, Research Assistant
+    <br>
+    <em>Ewha Health Data Science Lab, Ewha Womans University</em>, 2024 &ndash; 2025
+    <br>
+    <p></p>
+    <p>
+    Non-linear Poisson regression (GAMs with cyclic cubic splines) quantifies the seasonal relative risk of acute cardiac and neurological ER admissions, with mean temperature modeled as a separate smoother to remove environmental confounding.
+    </p>
+  </td>
+</tr>
+
+
+<tr onmouseout="ej_stop()" onmouseover="ej_start()">
+  <td style="padding:16px;width:20%;vertical-align:middle">
+    <div class="one">
+      <div class="two" id='ej_image'>
+        <img src='images/ej_after.jpg' width=100%>
+      </div>
+      <img src='images/ej_before.jpg' width=100%>
+    </div>
+    <script type="text/javascript">
+      function ej_start() {
+        document.getElementById('ej_image').style.opacity = "1";
+      }
+
+      function ej_stop() {
+        document.getElementById('ej_image').style.opacity = "0";
+      }
+      ej_stop()
+    </script>
+  </td>
+  <td style="padding:8px;width:80%;vertical-align:middle">
+    <span class="papertitle">Quantifying Environmental Justice Disparities in Air Pollution Exposure Across the U.S.</span>
+    <br>
+    <strong>Jeongin Oh</strong>, Research Assistant
+    <br>
+    <em>Ewha Health Data Science Lab, Ewha Womans University</em>, 2024 &ndash; 2025
+    <br>
+    <p></p>
+    <p>
+    Integrating 18 years (2002&ndash;2020) of U.S. Census LODES data with EPA emission inventories lets you measure air-pollution exposure inequality across 40+ population subgroups, using population-weighted means, the Atkinson Index, and the coefficient of variation relative to NAAQS standards.
+    </p>
+  </td>
+</tr>
+
+          </tbody></table>
+
+
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+              <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <h2>Projects</h2>
+              </td>
+            </tr>
+          </tbody></table>
+          <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+
+
+<tr onmouseout="signboard_stop()" onmouseover="signboard_start()">
+  <td style="padding:16px;width:20%;vertical-align:middle">
+    <div class="one">
+      <div class="two" id='signboard_image'>
+        <img src='images/signboard_after.jpg' width=100%>
+      </div>
+      <img src='images/signboard_before.jpg' width=100%>
+    </div>
+    <script type="text/javascript">
+      function signboard_start() {
+        document.getElementById('signboard_image').style.opacity = "1";
+      }
+
+      function signboard_stop() {
+        document.getElementById('signboard_image').style.opacity = "0";
+      }
+      signboard_stop()
+    </script>
+  </td>
+  <td style="padding:8px;width:80%;vertical-align:middle">
+    <span class="papertitle">Automated Signboard Analysis &amp; Generative Design System</span>
+    <br>
+    <em>Computer Vision</em> &middot; Detectron2, Mask R-CNN, ResNet
+    <br>
+    <!-- <a href="#">code</a> -->
+    <p></p>
+    <p>
+    Fine-tuning Mask R-CNN on a custom 4,000+ image instance segmentation dataset (5 classes) improves small-object detection from 65% to 91%, and a ResNet-18 shape classifier (90% validation accuracy) completes an end-to-end signage feature extraction pipeline.
+    </p>
+  </td>
+</tr>
+
+
+<tr onmouseout="pd_stop()" onmouseover="pd_start()">
+  <td style="padding:16px;width:20%;vertical-align:middle">
+    <div class="one">
+      <div class="two" id='pd_image'>
+        <img src='images/pd_after.jpg' width=100%>
+      </div>
+      <img src='images/pd_before.jpg' width=100%>
+    </div>
+    <script type="text/javascript">
+      function pd_start() {
+        document.getElementById('pd_image').style.opacity = "1";
+      }
+
+      function pd_stop() {
+        document.getElementById('pd_image').style.opacity = "0";
+      }
+      pd_stop()
+    </script>
+  </td>
+  <td style="padding:8px;width:80%;vertical-align:middle">
+    <span class="papertitle">Parkinson's Disease scRNA-seq Gene Interaction Analysis</span>
+    <br>
+    <em>Graph Neural Networks</em> &middot; PyTorch, NetworkX
+    <br>
+    <!-- <a href="#">code</a> -->
+    <p></p>
+    <p>
+    Clustering 41,000+ single-cell RNA-seq records from the Human Cell Atlas into 45 expression clusters, then computing betweenness centrality on a GNN-derived gene interaction network, surfaces 10 hub genes and 3 co-expression communities linked to Parkinson's disease mechanisms.
+    </p>
+  </td>
+</tr>
+
+
+<tr onmouseout="datahack_stop()" onmouseover="datahack_start()">
+  <td style="padding:16px;width:20%;vertical-align:middle">
+    <div class="one">
+      <div class="two" id='datahack_image'>
+        <img src='images/datahack_after.jpg' width=100%>
+      </div>
+      <img src='images/datahack_before.jpg' width=100%>
+    </div>
+    <script type="text/javascript">
+      function datahack_start() {
+        document.getElementById('datahack_image').style.opacity = "1";
+      }
+
+      function datahack_stop() {
+        document.getElementById('datahack_image').style.opacity = "0";
+      }
+      datahack_stop()
+    </script>
+  </td>
+  <td style="padding:8px;width:80%;vertical-align:middle">
+    <span class="papertitle">Music Streaming User Behavior Modeling &amp; Retention Optimization</span>
+    <br>
+    <em>DataHack</em>, 2026 &middot; XGBoost, LightGBM
+    <br>
+    <!-- <a href="#">code</a> -->
+    <p></p>
+    <p>
+    A cross-validated XGBoost + LightGBM ensemble over 50+ engineered features (session momentum, repeat history, taste similarity) predicts song skips with 94.84% CV accuracy, and CLV-based rank ensembling picks the top 125 users to target for retention out of 500 at-risk candidates.
+    </p>
+  </td>
+</tr>
+
+
+<tr onmouseout="exchange_stop()" onmouseover="exchange_start()">
+  <td style="padding:16px;width:20%;vertical-align:middle">
+    <div class="one">
+      <div class="two" id='exchange_image'>
+        <img src='images/exchange_after.jpg' width=100%>
+      </div>
+      <img src='images/exchange_before.jpg' width=100%>
+    </div>
+    <script type="text/javascript">
+      function exchange_start() {
+        document.getElementById('exchange_image').style.opacity = "1";
+      }
+
+      function exchange_stop() {
+        document.getElementById('exchange_image').style.opacity = "0";
+      }
+      exchange_stop()
+    </script>
+  </td>
+  <td style="padding:8px;width:80%;vertical-align:middle">
+    <span class="papertitle">Exchange Recommendation System for Study Abroad Matching</span>
+    <br>
+    <em>NLP &amp; Retrieval</em> &middot; PyTorch, SBERT, BERTopic
+    <br>
+    <!-- <a href="#">demo</a> / <a href="#">code</a> -->
+    <p></p>
+    <p>
+    Topic modeling and a fine-tuned SBERT classifier (88% F1 across 9 categories) on 2K+ sentences crawled from exchange reports in 13 countries power a RAG-inspired semantic retrieval system, deployed as a Streamlit web app.
+    </p>
+  </td>
+</tr>
+
+          </tbody></table>
+
+          
+					<table style="width:100%; margin:0 auto; border:0; border-spacing:0; padding:16px;"><tbody>
+            <tr>
+              <td>
+                <h2>Miscellanea</h2>
+              </td>
+            </tr>
+          </tbody></table>
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            
+           
+            <tr>
+              <td align="center" style="padding:16px;width:20%;vertical-align:middle">
+						     <div class="colored-box" style="background-color: #fcb97d;">
+								 <h2>Education</h2>
+								 </div>
+              </td>
+              <td style="padding:8px;width:80%;vertical-align:middle">
+                B.Eng. in Data Science, Ewha Womans University, 2027 (expected)
+                <br>
+                Exchange Student in Computer Science, The University of Texas at Austin, Spring 2026
+              </td>
+            </tr>
+
+
+            <tr>
+              <td align="center" style="padding:16px;width:20%;vertical-align:middle">
+						     <div class="colored-box" style="background-color: #aaba9e;">
+								 <h2>Honors &amp; Awards</h2>
+								 </div>
+              </td>
+              <td style="padding:8px;width:80%;vertical-align:center">
+                Korea&ndash;U.S. Government Special Scholarship for Outstanding STEM Students (KORUS), 2025
+                <br>
+                Sindoh Gaheon Foundation Scholarship (full tuition, 5 semesters), 2025
+                <br>
+                Data Science H1 Scholarship (full tuition, first year), 2023
+              </td>
+            </tr>
+
+            <tr>
+              <td align="center" style="padding:16px;width:20%;vertical-align:middle">
+						     <div class="colored-box" style="background-color: #c6b89e;">
+								 <h2>Leadership &amp; Service</h2>
+								 </div>
+              </td>
+              <td style="padding:8px;width:80%;vertical-align:center">
+                Directed Reading Program (Computational Geometry in Medicine), UT Austin, 2026
+                <br>
+                Global Student Mentor, Ewha Womans University, 2025
+                <br>
+                Founder &amp; Leader, Random Forest (Band Club of the Department of AI), 2024&ndash;2025
+                <br>
+                Executive Member, Deep Learning Session, Euron (Data Science &amp; AI Club), 2024&ndash;2025
+              </td>
+            </tr>
+						
+						
+           
+            <tr>
+              <td align="center" style="padding:16px;width:20%;vertical-align:middle">
+						     <div class="colored-box" style="background-color: #edd892;">
+								 <h2>Teaching</h2>
+								 </div>
+              </td>
+              <td style="padding:8px;width:80%;vertical-align:center">
+                Teaching Assistant, Data Structures, Ewha Womans University, Spring 2025
+                <br>
+                Korean Language Assistant Volunteer for international students, 2024&ndash;2025
+              </td>
+            </tr>
+            
+          </tbody></table>
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+              <td style="padding:0px">
+                <br>
+                <p style="text-align:right;font-size:small;">
+                  Website template from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a>.
+                </p>
+              </td>
+            </tr>
+          </tbody></table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
